@@ -1,0 +1,13 @@
+# Agent B — Rail round 01
+Checked 27 Nov 2026 IST. Latest prior commit was 32138fd8; no peer issues or commits found.
+
+All dates below are projected from published recurring timetables, not confirmed date-specific operations or availability. 25 Dec is Friday; 26 Dec Saturday; 1 Jan Friday; 2 Jan Saturday; 3 Jan Sunday; 4 Jan Monday.
+
+- Kashmir: 12919 daily INDB 12:15 Dec 25 -> SVDK 16:30 Dec 26 (28h15). Official Northern Railway revision effective Oct 18 2026 changes JAT arrival/departure to 14:15/14:20, correcting ConfirmTkt's stale 14:30/14:35. 12920 daily SVDK 08:35 Jan 2 -> INDB 13:35 Jan 3, or Jan 3 -> Jan 4. Return indicative SL 735, 3A 1860, 2A 2640 INR/person, NOT holiday quotes. Katra–Kashmir onward connection still unverified; overnight buffer recommended. https://www.confirmtkt.com/train-schedule/12919 ; https://nr.indianrailways.gov.in/nr-view/HQ/Head%20Quarter/1787284639682-Extension%20PDF.pdf ; https://www.ixigo.com/by-train-rail/katra-to-indore-by-train
+- Himachal: 19307 INDB 05:30 Dec 25 -> CDG 05:00 Dec 26; Thu/Fri runs, extended to Una Himachal; 19308 reverse identified, exact return schedule pending. Alternative 12919 to UMB 07:30 next day, not Chandigarh itself. Indicative outbound SL 580, 3A 1510, 2A 2155. https://erail.in/trains-between-stations/indore-jn-bg-INDB/chandigarh-CDG ; https://www.confirmtkt.com/trains/indore-to-chandigarh-train-tickets
+- Uttarakhand: 14317 Sat/Sun INDB 15:00 Dec 26 -> DDN 19:40 Dec 27; 14318 Fri/Sat DDN 05:50 Jan 2 -> INDB 06:50 Jan 3. Only five full destination days Dec 28–Jan 1. https://www.indiantrain.in/railway-station/indb
+- Gujarat: daily 19310 INDB 23:00 Dec 25 -> ADI 08:20 Dec 26 (alternate source 08:25); daily 19309 reverse arrives INDB 05:45, departure pending. Approximate outbound SL 300, 3A 815, 2A 1165. https://erail.in/trains-between-stations/indore-jn-bg-INDB/ahmedabad-jn-ADI ; https://etrain.in/station/indb
+- Rajasthan: 12465 daily INDB 06:00 toward Bhagat ki Kothi; 12973 Sat/Mon INDB 22:20 toward Jaipur; 12974 return arrivals Fri/Sun per station board; 14801 daily Jodhpur return arrives 23:05. Exact dates/times still pending. https://etrain.in/station/indb
+- Northeast: 19306 return reaches INDB Sunday 05:00. Need originating date and outbound 19305 schedule; do not confuse station arrival day with origin departure day. https://etrain.in/station/indb
+
+No live CNF/RAC/WL for target dates was accessible in results. Search snippets showing waitlists for Nov 26 or Sep 17 are NOT evidence for December/January. No complete cost comparison yet; no itinerary selected. Next: check return schedules, Katra/Srinagar rail and Northeast travel duration, actual IRCTC inventory, lodging/transfer costs. Compare using per-adult rail cost until family size is known.
